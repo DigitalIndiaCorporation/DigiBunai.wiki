@@ -1,1 +1,1 @@
-DigiBunai<sup>&reg;</sup> &copy; Digital India Corporation (formerly Media Lab Asia)
+DigiBunai<sup>&trade;</sup> &copy; Digital India Corporation (formerly Media Lab Asia)
