@@ -1,4 +1,4 @@
-# DigiBunai
+# DigiBunai<sup>&trade;</sup>
 
 
 DigiBunai is an open-source software for advanced weaving design - an efficient tool for creating, editing and analyzing Fabric, Artwork, Weaves and color ways and keeping a library archive.
